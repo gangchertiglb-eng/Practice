@@ -9,6 +9,7 @@
 
   <ItemGroup>
     <Folder Include="ThirdTask\" />
+    <Folder Include="database\" />
   </ItemGroup>
 
 </Project>
